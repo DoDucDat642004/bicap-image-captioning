@@ -1,0 +1,1 @@
+Place your trusted `final_scst_model.zip` (or matching `ce_model.zip` + `scst_resume.zip`) and exported bundles inside this directory. All model weights, `.onnx` / `.mlpackage` artifacts, and `.zip` archives are ignored by Git. Run `python -m bicap prepare` into a new subdirectory; existing bundle directories are never overwritten.

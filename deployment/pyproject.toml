@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swinv2-bicap"
+version = "6.3.0"
+description = "Bilingual SwinV2-BiCap inference and artifact tools"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.scripts]
+bicap = "bicap.__main__:main"
+bicap-serve-env = "bicap.env_launcher:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["bicap*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+bicap = ["index.html"]

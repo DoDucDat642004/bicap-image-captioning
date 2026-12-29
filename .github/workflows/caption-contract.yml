@@ -1,0 +1,32 @@
+name: Caption API contract
+
+on:
+  push:
+    branches: [main, master, "refactor/**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  api-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight API dependencies
+        run: python -m pip install "fastapi>=0.115,<1" "Pillow>=10,<13" "python-multipart>=0.0.18,<1" httpx
+      - name: Run ASGI API contract and LAN/CORS security policy tests
+        run: |
+          PYTHONPATH=deployment python -m unittest discover -s deployment/tests -p test_api_contract.py -v
+          PYTHONPATH=deployment python -m unittest discover -s deployment/tests -p test_lan_policy.py -v
+          PYTHONPATH=deployment python -m unittest discover -s deployment/tests -p test_env_launcher.py -v
+      - name: Run ONNX export CLI preflight tests
+        run: cd deployment && python -m unittest discover -s tests -p test_export_onnx_cli.py -v

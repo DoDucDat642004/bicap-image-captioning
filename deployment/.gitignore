@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+reports/
+models/*
+!models/README.md
+*.pt
+*.onnx
+*.mlpackage/
+
+# Packaging output
+*.egg-info/
+build/
+dist/
+.venv-coreml/
