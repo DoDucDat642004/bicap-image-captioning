@@ -1,4 +1,6 @@
-# SwinV2-BiCap (`Image-Caption-EN-VN` / `bicap-image-captioning`)
+# SwinV2-BiCap (`bicap-image-captioning`)
+
+[![Caption API Contract CI](https://github.com/DoDucDat642004/bicap-image-captioning/actions/workflows/caption-contract.yml/badge.svg)](https://github.com/DoDucDat642004/bicap-image-captioning/actions/workflows/caption-contract.yml) [![Source & Metrics Verification CI](https://github.com/DoDucDat642004/bicap-image-captioning/actions/workflows/ci.yml/badge.svg)](https://github.com/DoDucDat642004/bicap-image-captioning/actions/workflows/ci.yml)
 
 End-to-end training, reference inference, web serving, and mobile graph conversion for **SwinV2-BiCap V6.3**: a bilingual English–Vietnamese image captioning model combining a **SwinV2-Large** (`384×384`) visual backbone, multi-scale structured visual memory (`344` tokens), a shared `8,000`-piece SentencePiece vocabulary with language-specific masks, and independent 4-layer Transformer decoders for English and Vietnamese.
 
@@ -117,10 +119,10 @@ python -m pytest -q
 
 ## Related SwinV2-BiCap Repositories
 
-| Repository | Target Name | Role in SwinV2-BiCap Ecosystem |
+| Repository | Status | Role in SwinV2-BiCap Ecosystem |
 | --- | --- | --- |
-| `Image-Caption-EN-VN` (this repo) | `bicap-image-captioning` | Core training notebooks, SCST V6.3 metrics, FastAPI/ASGI server, and ONNX/Core ML exporters |
-| [Android_IMAGE_CAPTION](https://github.com/DoDucDat642004/Android_IMAGE_CAPTION) | `bicap-android` | Native Kotlin Android client with API v1 `RemoteCaptionEngine` and 5-graph ONNX Runtime `OfflineCaptionEngine` |
-| `iOS_IMAGE_CAPTION` (sibling repo) | `bicap-ios` | Native SwiftUI iOS 16+ client and `BiCapCore` package with online API v1 and 5-graph Core ML offline runner |
-| [FastAPI_Ngrok_ImageCaption](https://github.com/DoDucDat642004/FastAPI_Ngrok_ImageCaption) | *(archive after publish)* | Archived wrapper — 12-factor env & ASGI factory consolidated into `deployment/bicap/env_launcher.py` |
-| [data_image_caption](https://github.com/DoDucDat642004/data_image_caption) | *(dataset hosting)* | Companion Vietnamese caption dataset (`2,931` contiguous JPEGs / `14,628` deduplicated captions) |
+| [bicap-image-captioning](https://github.com/DoDucDat642004/bicap-image-captioning) | Active (Core) | Core training notebooks, SCST V6.3 metrics, FastAPI/ASGI server, and ONNX/Core ML exporters |
+| [bicap-ios](https://github.com/DoDucDat642004/bicap-ios) | Active | Native SwiftUI iOS 16+ client and `BiCapCore` package with online API v1 and 5-graph Core ML offline runner |
+| [bicap-android](https://github.com/DoDucDat642004/bicap-android) | Active | Native Kotlin Android client with API v1 `RemoteCaptionEngine` and 5-graph ONNX Runtime `OfflineCaptionEngine` |
+| [FastAPI_Ngrok_ImageCaption](https://github.com/DoDucDat642004/FastAPI_Ngrok_ImageCaption) | Archived | Legacy wrapper — 12-factor env & ASGI factory consolidated into `deployment/bicap/env_launcher.py` |
+| [data_image_caption](https://github.com/DoDucDat642004/data_image_caption) | Dataset | Companion Vietnamese caption corpus (`2,931` contiguous JPEGs / `14,628` deduplicated captions) |
