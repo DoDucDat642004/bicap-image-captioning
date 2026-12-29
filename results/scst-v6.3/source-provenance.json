@@ -1,0 +1,18 @@
+{
+  "notebooks/swinv2-bicap-v6.3-ce-scst.ipynb": {
+    "original": "swinv2-bicap-v5-large-scst-clean(1).ipynb",
+    "sha256": "f4d571d3e28eaf740c398d04a118397be0103e35fa2da347dbd1933dbb8ba8e2"
+  },
+  "notebooks/swinv2-bicap-v5.2-ce.ipynb": {
+    "original": "swinv2-bicap-v5-large-structured-clean(1).ipynb",
+    "sha256": "545fd1470464f6089aef084891b4c6775588a0cded0ca4f4238a896119baf924"
+  },
+  "deployment/": {
+    "original": "SwinV2-BiCap-V6.3-Deploy(1).zip",
+    "sha256": "6577b575c0adb3c9622b8119e87a0ccadbdf43e83fafc8688f1595b1698c50f7"
+  },
+  "results/scst-v6.3/": {
+    "original": "swinv2_bicap_v6_scst_results_max.zip",
+    "sha256": "294a3f8a2797c56244ffb2fbcd12c5485d5872519f099d5bed69f06ddc6fad16"
+  }
+}

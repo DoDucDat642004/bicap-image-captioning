@@ -1,0 +1,12 @@
+{
+  "model_sha256": "5a04b2a17af60879ba1138e8b9f5576ddf1b8a3db307f9cca791e271fb9c8311",
+  "manifest_hash": "917c7348de36e837679d682bfdbd7543460d05f70ada44cae67e1430b4f52669",
+  "tokenizer_hash": "feffe3c6c0f995af8dd346247a3c32c38cabc0e28cd395d19917fa7177391568",
+  "epoch": 84,
+  "score": 1.3905268309575922,
+  "counts": {
+    "test": 3600,
+    "val": 4392,
+    "train": 113825
+  }
+}
