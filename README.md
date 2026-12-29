@@ -18,6 +18,7 @@ End-to-end training, reference inference, web serving, and mobile graph conversi
 | [notebooks/swinv2-bicap-v6.3-ce-scst.ipynb](notebooks/swinv2-bicap-v6.3-ce-scst.ipynb) | Unified Kaggle `2× T4` workflow (`ce_start`, `ce_resume`, `scst_start`, `scst_resume`) |
 | [notebooks/swinv2-bicap-v5.2-ce.ipynb](notebooks/swinv2-bicap-v5.2-ce.ipynb) | Standalone Cross-Entropy V5.2 training notebook |
 | [deployment/](deployment/) | Installable `swinv2-bicap` (`bicap`) Python package, FastAPI web UI/API, ONNX & Core ML exporters, mobile bundle packagers, and parity gates |
+| [datasets/vietnamese_captions/](datasets/vietnamese_captions/) | Curated Vietnamese caption corpus (`14,628` deduplicated captions across `2,931` contiguous image IDs) & integrity tests |
 | [results/scst-v6.3/](results/scst-v6.3/) | Author-reported training metrics, shard history (`48/48`), and checkpoint provenance metadata |
 | [scripts/verify_source.py](scripts/verify_source.py) | Offline AST/bytecode compiler for notebooks, embedded scripts, deployment modules, and reported CIDEr harmonic consistency |
 | [legacy/image-caption-en-vn.ipynb](legacy/image-caption-en-vn.ipynb) | Original prototype notebook retained for historical reference |
@@ -125,4 +126,4 @@ python -m pytest -q
 | [bicap-ios](https://github.com/DoDucDat642004/bicap-ios) | Active | Native SwiftUI iOS 16+ client and `BiCapCore` package with online API v1 and 5-graph Core ML offline runner |
 | [bicap-android](https://github.com/DoDucDat642004/bicap-android) | Active | Native Kotlin Android client with API v1 `RemoteCaptionEngine` and 5-graph ONNX Runtime `OfflineCaptionEngine` |
 | [FastAPI_Ngrok_ImageCaption](https://github.com/DoDucDat642004/FastAPI_Ngrok_ImageCaption) | Archived | Legacy wrapper — 12-factor env & ASGI factory consolidated into `deployment/bicap/env_launcher.py` |
-| [data_image_caption](https://github.com/DoDucDat642004/data_image_caption) | Dataset | Companion Vietnamese caption corpus (`2,931` contiguous JPEGs / `14,628` deduplicated captions) |
+| [datasets/vietnamese_captions/](datasets/vietnamese_captions/) | Merged In-Repo | Consolidated Vietnamese caption corpus (`14,628` deduplicated captions across `2,931` contiguous IDs; raw Flickr8k images external) |
