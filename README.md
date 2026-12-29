@@ -125,5 +125,5 @@ python -m pytest -q
 | [bicap-image-captioning](https://github.com/DoDucDat642004/bicap-image-captioning) | Active (Core) | Core training notebooks, SCST V6.3 metrics, FastAPI/ASGI server, and ONNX/Core ML exporters |
 | [bicap-ios](https://github.com/DoDucDat642004/bicap-ios) | Active | Native SwiftUI iOS 16+ client and `BiCapCore` package with online API v1 and 5-graph Core ML offline runner |
 | [bicap-android](https://github.com/DoDucDat642004/bicap-android) | Active | Native Kotlin Android client with API v1 `RemoteCaptionEngine` and 5-graph ONNX Runtime `OfflineCaptionEngine` |
-| [FastAPI_Ngrok_ImageCaption](https://github.com/DoDucDat642004/FastAPI_Ngrok_ImageCaption) | Archived | Legacy wrapper — 12-factor env & ASGI factory consolidated into `deployment/bicap/env_launcher.py` |
+| `FastAPI_Ngrok_ImageCaption` | Removed | Legacy wrapper consolidated into `deployment/bicap/env_launcher.py` (remote deleted) |
 | [datasets/vietnamese_captions/](datasets/vietnamese_captions/) | Merged In-Repo | Consolidated Vietnamese caption corpus (`14,628` deduplicated captions across `2,931` contiguous IDs; raw Flickr8k images external) |
