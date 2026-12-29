@@ -97,8 +97,10 @@ See [deployment/README.md](deployment/README.md) and [deployment/docs/NATIVE.md]
 | --- | ---: | ---: | --- | --- |
 | PyTorch CPU FP32 (`model.pt`) | 1.042 GB | 0.0 (reference) | Reference | **Reference** |
 | ONNX Runtime CPU FP32 (`extended` opt) | 1.052 GiB | Within `2e-3` (`0.0` vs Android host JNI) | Exact match | **Host PASS** (Android device pending) |
-| Core ML `MLProgram` FP32 | 1.668 GiB | `0.0002951622` (`<= 2e-3`) | Exact match | **Host PASS** (iPhone RAM-guarded) |
+| Core ML `MLProgram` FP32 | 1.668 GB | `0.0002951622` (`<= 2e-3`) | Exact match | **Host PASS** (iPhone RAM-guarded) |
 | Core ML Reduced Precision (FP16 / Mixed / W8A32 INT8) | 0.40–1.12 GiB | `0.857–1.047` (`> 2e-2`) | Sample text matched | **FAIL** (unapproved for offline use) |
+
+The FP32 Core ML check used one real image on Apple Silicon with PyTorch 2.13.0, torchvision 0.28.0 and coremltools 9.0. All 176,128 encoder values met the absolute and relative tolerance of 0.002 against the FP32 ONNX fixture. Both generated captions matched exactly. The [Swift tests](https://github.com/DoDucDat642004/bicap-ios) also checked the exported bundle and the local FastAPI endpoint. Physical iPhone memory and latency still need measurement.
 
 ## Verification & Tests
 

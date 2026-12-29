@@ -9,7 +9,7 @@ Standalone Python package (`swinv2-bicap`, import name `bicap`) for preparing **
 - **Backend Support**:
   - **PyTorch CPU FP32**: Authoritative reference runtime (`--device mps` and `--device cuda` supported; validate parity against CPU before serving).
   - **ONNX Runtime CPU FP32**: Exported at opset 17 (`5` static-shape graphs) using the validated `extended` ORT graph-optimization policy (`rtol=atol=2e-3`).
-  - **Apple Core ML (`MLProgram`, iOS 16+)**: FP32 (`1.668 GiB`) passes host numerical (`max_error = 0.000295 <= 2e-3`) and real-image EN/VI caption parity on Apple Silicon. Reduced-precision Core ML candidates (full FP16, `linear_conv` mixed FP16, and weight-only INT8) exceeded the `0.02` vision-tensor gate and remain unapproved.
+  - **Apple Core ML (`MLProgram`, iOS 16+)**: FP32 (`1.668 GB`) passes host numerical (`max_error = 0.000295 <= 2e-3`) and real-image EN/VI caption parity on Apple Silicon. Reduced-precision Core ML candidates (full FP16, `linear_conv` mixed FP16, and weight-only INT8) exceeded the `0.02` vision-tensor gate and remain unapproved.
 - **Network Safety**: `bicap serve` defaults to loopback (`127.0.0.1`), rejects wildcard `0.0.0.0` binding, requires an explicit `--client-ip` RFC1918 peer for private-LAN mobile development, ignores `X-Forwarded-For` headers (`proxy_headers=False`), enforces `10 MiB` and `24 MP` image caps, and serializes inference behind a thread lock.
 
 ## 2. Installation

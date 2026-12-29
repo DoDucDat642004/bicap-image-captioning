@@ -20,7 +20,7 @@ All automated checks below run without internet access or committed model weight
 Executed locally using the author's final SCST V6.3 checkpoint (`model.pt`, shard `48/48`, validation harmonic CIDEr `1.521525213318554`; artifacts gitignored):
 
 - **5-Graph ONNX FP32 (`1.052 GiB`, ORT `extended` optimization)**: Passed `onnx.checker`, sampled tensor tolerance (`rtol=atol=2e-3`), ASGI `/health` + `/caption` (`en`, `vi`, `both`), and exact bilingual caption parity on a real photograph (`1.088 s` PyTorch CPU vs. `1.125 s` ONNX CPU, 2 threads). Matched `0.0` input and `0.0` vision max error through `Android_IMAGE_CAPTION` Kotlin/ORT desktop JNI (`11/11` behavioral JUnit tests PASS).
-- **5-Graph Core ML FP32 (`1.668 GiB`, `MLProgram` iOS 16+)**: Passed `export_ios_bundle.py`, `diagnose_coreml.py`, and `iOS_IMAGE_CAPTION` Swift host tests (`9/9` PASS, `0.0` raster error, `0.0002951622` max vision abs error, exact EN/VI captions).
+- **5-Graph Core ML FP32 (`1.668 GB`, `MLProgram` iOS 16+)**: Passed `export_ios_bundle.py`, `diagnose_coreml.py`, and `iOS_IMAGE_CAPTION` Swift host tests (`9/9` PASS, `0.0` raster error, `0.0002951622` max vision abs error, exact EN/VI captions).
 - **Reduced-Precision Core ML Candidates**: Full FP16 (`1.047` max vision error), weight-only INT8 (`0.994`), and `linear_conv` mixed FP16 (`0.857`) failed the `0.02` vision-tensor gate and remain unapproved.
 
 ## 3. Remaining Acceptance Gates (Not Certified Here)
