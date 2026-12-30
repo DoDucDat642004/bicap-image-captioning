@@ -21,7 +21,6 @@ End-to-end training, reference inference, web serving, and mobile graph conversi
 | [datasets/vietnamese_captions/](datasets/vietnamese_captions/) | Curated Vietnamese caption corpus (`14,628` deduplicated captions across `2,931` contiguous image IDs) & integrity tests |
 | [results/scst-v6.3/](results/scst-v6.3/) | Author-reported training metrics, shard history (`48/48`), and checkpoint provenance metadata |
 | [scripts/verify_source.py](scripts/verify_source.py) | Offline AST/bytecode compiler for notebooks, embedded scripts, deployment modules, and reported CIDEr harmonic consistency |
-| [legacy/image-caption-en-vn.ipynb](legacy/image-caption-en-vn.ipynb) | Original prototype notebook retained for historical reference |
 
 ## Reported Training & Zero-Shot Results
 
